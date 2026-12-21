@@ -1,12 +1,68 @@
-<svg xmlns="http://www.w3.org/2000/svg" id="flag-icons-cg" viewBox="0 0 640 480">
-  <defs>
-    <clipPath id="cg-a">
-      <path fill-opacity=".7" d="M-79.5 32h640v480h-640z"/>
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg
+   id="flag-icons-as"
+   viewBox="0 0 640 480"
+   version="1.1"
+   sodipodi:docname="cg.svg"
+   inkscape:version="1.4.3 (0d15f75, 2025-12-25)"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <defs
+     id="defs70">
+    <clipPath
+       id="f">
+      <path
+         d="M -50,-30 H 50 V 30 H -50 Z"
+         id="path1" />
+    </clipPath>
+    <clipPath
+       id="g">
+      <path
+         d="m -31.5,0 v -70 h 63 V 0 Z M 0,-47 v 12 h 31.5 v -12 z"
+         id="path1-4" />
+    </clipPath>
+    <clipPath
+       id="B">
+      <circle
+         r="735"
+         id="circle13"
+         cx="0"
+         cy="0" />
     </clipPath>
   </defs>
-  <g fill-rule="evenodd" stroke-width="1pt" clip-path="url(#cg-a)" transform="translate(79.5 -32)">
-    <path fill="#ffd100" d="M-119.5 32h720v480h-720z"/>
-    <path fill="#009739" d="M-119.5 32v480l480-480z"/>
-    <path fill="#dc241f" d="M120.5 512h480V32z"/>
-  </g>
+  <sodipodi:namedview
+     id="namedview70"
+     pagecolor="#ffffff"
+     bordercolor="#000000"
+     borderopacity="0.25"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1"
+     inkscape:zoom="0.44672944"
+     inkscape:cx="456.65224"
+     inkscape:cy="-345.84692"
+     inkscape:window-width="2560"
+     inkscape:window-height="1494"
+     inkscape:window-x="-11"
+     inkscape:window-y="-11"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="flag-icons-as" />
+  <path
+     fill="#009739"
+     d="M 0,0 H 640 V 480 H 0 Z"
+     id="path1-1"
+     style="stroke-width:0.754247" />
+  <path
+     d="M 0,480 426.66667,0 H 640 v 480 z"
+     fill="#ffd100"
+     id="path2"
+     style="stroke-width:0.754247" />
+  <path
+     d="M 640,0 V 480 H 213.33333 Z"
+     fill="#dc241f"
+     id="path3"
+     style="stroke-width:0.754247" />
 </svg>
