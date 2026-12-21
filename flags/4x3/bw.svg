@@ -1,7 +1,76 @@
-<svg xmlns="http://www.w3.org/2000/svg" id="flag-icons-bw" viewBox="0 0 640 480">
-  <g fill-rule="evenodd">
-    <path fill="#6da9d2" d="M0 0h640v480H0z"/>
-    <path fill="#fff" d="M0 160h640v160H0z"/>
-    <path fill="#000001" d="M0 186h640v108H0z"/>
-  </g>
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg
+   id="flag-icons-as"
+   viewBox="0 0 640 480"
+   version="1.1"
+   sodipodi:docname="bw.svg"
+   inkscape:version="1.4.3 (0d15f75, 2025-12-25)"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <defs
+     id="defs70">
+    <clipPath
+       id="f">
+      <path
+         d="M -50,-30 H 50 V 30 H -50 Z"
+         id="path1" />
+    </clipPath>
+    <clipPath
+       id="g">
+      <path
+         d="m -31.5,0 v -70 h 63 V 0 Z M 0,-47 v 12 h 31.5 v -12 z"
+         id="path1-4" />
+    </clipPath>
+    <clipPath
+       id="B">
+      <circle
+         r="735"
+         id="circle13"
+         cx="0"
+         cy="0" />
+    </clipPath>
+  </defs>
+  <sodipodi:namedview
+     id="namedview70"
+     pagecolor="#ffffff"
+     bordercolor="#000000"
+     borderopacity="0.25"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1"
+     inkscape:zoom="1.7869178"
+     inkscape:cx="298.27898"
+     inkscape:cy="245.95424"
+     inkscape:window-width="2560"
+     inkscape:window-height="1494"
+     inkscape:window-x="-11"
+     inkscape:window-y="-11"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="flag-icons-as" />
+  <rect
+     width="640"
+     height="480"
+     fill="#6da9d2"
+     id="rect1"
+     x="0"
+     y="0"
+     style="stroke-width:18.8562" />
+  <rect
+     y="180"
+     width="640"
+     height="120"
+     fill="#ffffff"
+     id="rect2"
+     x="0"
+     style="stroke-width:18.8562" />
+  <rect
+     y="199.99998"
+     width="640"
+     height="80"
+     id="rect3"
+     x="0"
+     style="stroke-width:18.8562" />
 </svg>
