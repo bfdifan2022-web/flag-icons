@@ -1,14 +1,68 @@
-<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" id="flag-icons-cw" viewBox="0 0 640 480">
-  <defs>
-    <clipPath id="cw-a">
-      <path fill-opacity=".7" d="M0 0h682.7v512H0z"/>
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg
+   id="flag-icons-as"
+   viewBox="0 0 640 480"
+   version="1.1"
+   sodipodi:docname="cw.svg"
+   inkscape:version="1.4.3 (0d15f75, 2025-12-25)"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <defs
+     id="defs70">
+    <clipPath
+       id="f">
+      <path
+         d="M -50,-30 H 50 V 30 H -50 Z"
+         id="path1" />
     </clipPath>
-    <path id="cw-b" d="m0-1 .2.7H1L.3 0l.2.7L0 .4l-.6.4.2-.7-.5-.4h.7z"/>
+    <clipPath
+       id="g">
+      <path
+         d="m -31.5,0 v -70 h 63 V 0 Z M 0,-47 v 12 h 31.5 v -12 z"
+         id="path1-4" />
+    </clipPath>
+    <clipPath
+       id="B">
+      <circle
+         r="735"
+         id="circle13"
+         cx="0"
+         cy="0" />
+    </clipPath>
   </defs>
-  <g clip-path="url(#cw-a)" transform="scale(.94)">
-    <path fill="#002b7f" d="M0 0h768v512H0z"/>
-    <path fill="#f9e814" d="M0 320h768v64H0z"/>
-    <use xlink:href="#cw-b" width="13500" height="9000" x="2" y="2" fill="#fff" transform="scale(42.67)"/>
-    <use xlink:href="#cw-b" width="13500" height="9000" x="3" y="3" fill="#fff" transform="scale(56.9)"/>
-  </g>
+  <sodipodi:namedview
+     id="namedview70"
+     pagecolor="#ffffff"
+     bordercolor="#000000"
+     borderopacity="0.25"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1"
+     inkscape:zoom="0.5"
+     inkscape:cx="-110"
+     inkscape:cy="-517"
+     inkscape:window-width="2560"
+     inkscape:window-height="1494"
+     inkscape:window-x="-11"
+     inkscape:window-y="-11"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="flag-icons-as" />
+  <path
+     d="M 0,0 H 640 V 483.09169 H 0"
+     fill="#002b7f"
+     id="path1-1"
+     style="stroke-width:12.6112" />
+  <path
+     d="m 0,301.93231 h 640 v 60.38646 H 0"
+     fill="#f9e814"
+     id="path2"
+     style="stroke-width:12.6112" />
+  <path
+     d="M 56.360696,112.72139 57.70262,111.37948 80.51528,40.257641 104.66986,112.72139 42.94148,68.43799 H 119.431 m 9.39345,135.53406 32.20611,-96.61834 32.20611,96.61834 -83.19912,-59.04455 h 101.98603"
+     fill="#ffffff"
+     id="path3"
+     style="stroke-width:13.4192" />
 </svg>
